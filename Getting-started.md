@@ -24,12 +24,12 @@
 
 ## 2. Скачайте и распакуйте приложение
 
-Откройте [GitHub Releases](https://github.com/yomezza/dbcatalog/releases), выберите выпуск **v0.11.0** и раскройте **Assets**.
+Откройте [GitHub Releases](https://github.com/yomezza/dbcatalog/releases), выберите выпуск **v0.12.0** и раскройте **Assets**.
 
 | Система | Архив | Запуск |
 | --- | --- | --- |
-| Windows x64 | `CatalogDB-windows-x64-0.11.0.zip` | Распакуйте и откройте `CatalogDB.exe` |
-| Linux x64 | `CatalogDB-linux-x64-0.11.0.tar.gz` | Распакуйте и выполните `./CatalogDB` в графической сессии |
+| Windows x64 | `CatalogDB-windows-x64-0.12.0.zip` | Распакуйте и откройте `CatalogDB.exe` |
+| Linux x64 | `CatalogDB-linux-x64-0.12.0.tar.gz` | Распакуйте и выполните `./CatalogDB` в графической сессии |
 
 Для запуска пользователю не нужны Go и Node.js. В Windows требуется **Microsoft Edge WebView2 Runtime**. Облачная Linux-сборка требует **glibc 2.41+**, GTK 3 и WebKitGTK 4.1; например, Debian 13. Для более старого дистрибутива потребуется сборка в подходящей среде. [Подробности Linux](https://github.com/yomezza/dbcatalog/blob/catalogdb-go/docs/linux.md).
 
