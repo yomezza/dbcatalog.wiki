@@ -5,6 +5,7 @@
 ### Первые шаги
 
 - [Запуск и первый вход](Getting-started)
+- [Android-планшеты](Android)
 - [Первый сервер и база](First-catalog)
 - [Дерево, поиск и фильтры](Catalog-and-search)
 
