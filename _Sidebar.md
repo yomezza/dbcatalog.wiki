@@ -15,6 +15,7 @@
 - [Политики РК](Backup-policies)
 - [Импорт Excel](Excel-import)
 - [Экспорт и загрузки](Export-and-downloads)
+- [Печать в PDF](Printing-to-PDF)
 - [Вложения и инструкции](Attachments-and-instructions)
 - [История, версии и аудит](History-and-versions)
 - [Перемещение и удаление](Moving-and-deleting)
